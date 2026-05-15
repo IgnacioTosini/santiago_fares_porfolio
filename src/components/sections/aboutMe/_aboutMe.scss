@@ -11,9 +11,9 @@
 
     .aboutMeContent {
         display: flex;
+        padding: 0 1rem;
         gap: 5rem;
         max-width: 1300px;
-        padding: 0 1rem;
         align-items: center;
 
         @media (max-width: 768px) {
@@ -94,6 +94,11 @@
                 flex-wrap: wrap;
                 gap: 0.75rem;
                 margin-top: 1rem;
+
+                @media (max-width: 768px) {
+                    justify-content: center;
+                    align-items: center;
+                }
             }
         }
     }

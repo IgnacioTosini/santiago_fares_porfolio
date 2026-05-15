@@ -3,6 +3,7 @@ import { Inter, Space_Grotesk } from "next/font/google";
 import Footer from "@/components/layout/Footer/Footer";
 import Navbar from "@/components/layout/Navbar/Navbar";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -14,7 +15,7 @@ const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://santiagofares.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://santiago-fares-porfolio.vercel.app";
 const siteTitle = "Santiago Fares | Nutricionista Deportivo";
 const siteDescription = "Nutrición deportiva personalizada para mejorar rendimiento, composición corporal y hábitos sostenibles.";
 const siteImage = "/santiFares.png";
@@ -89,10 +90,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es" className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <body>
+      <body suppressHydrationWarning>
         <Navbar />
         {children}
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
