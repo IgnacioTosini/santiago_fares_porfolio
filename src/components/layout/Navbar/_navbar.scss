@@ -1,0 +1,146 @@
+@use '@/styles/variables' as *;
+
+.navbar {
+    position: sticky;
+    top: 1rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    background: transparent;
+    z-index: 1000;
+
+    @media (max-width: 768px) {
+        top: 0;
+    }
+
+    .navbarContainer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        background: $color-primary;
+        opacity: 0.98;
+        backdrop-filter: blur(100px);
+        border-radius: 2.5rem;
+        box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.12);
+        padding: 1rem 1.5rem;
+        border: 1px solid rgba($color-border, 0.2);
+
+        @media (max-width: 768px) {
+            padding: 0.75rem 1rem;
+            border-radius: 0;
+        }
+    }
+
+    .navbarBrandContainer {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+
+        .navbarLogo {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: $color-button;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: $font-family-secondary;
+            font-weight: $font-weight-bold;
+            font-size: 1.2rem;
+            color: $color-text-quaternary;
+            box-shadow: 0 0 0 2px rgba($color-button, 0.1);
+            user-select: none;
+
+            span {
+                line-height: 1;
+            }
+        }
+
+        .navbarBrand {
+            font-family: $font-family-secondary;
+            font-size: $font-size-medium;
+            font-weight: $font-weight-bold;
+            color: $color-text-primary;
+            line-height: 28px;
+            text-decoration: none;
+        }
+    }
+
+
+    .navbarActions {
+        display: flex;
+        align-items: center;
+        flex: 1;
+        justify-content: space-between;
+        min-width: 0;
+        gap: 1.5rem;
+    }
+
+    .navbarLinks {
+        display: flex;
+        gap: 1.5rem;
+        align-items: center;
+        flex-shrink: 1;
+        min-width: 0;
+
+        .navbarLink {
+            position: relative;
+            font-family: $font-family-primary;
+            font-size: $font-size-small;
+            font-weight: $font-weight-regular;
+            color: $color-text-secondary;
+            text-decoration: none;
+            transition: color 0.3s;
+            line-height: 20px;
+
+            &:hover {
+                color: $color-hover-secondary;
+            }
+
+            &:hover::after,
+            &.active::after {
+                transform: scaleX(1);
+            }
+
+            &.active {
+                color: $color-hover-secondary;
+            }
+        }
+    }
+
+    .navbarButton {
+        background: $color-button;
+        color: $color-text-quaternary;
+        border-radius: 2rem;
+        padding: 0.5rem 1.5rem;
+        font-family: $font-family-primary;
+        font-weight: $font-weight-bold;
+        font-size: 1rem;
+        border: none;
+        text-decoration: none;
+        transition: background 0.2s;
+        margin-left: 1.5rem;
+        box-shadow: 0 0 0 2px rgba($color-button, 0.1);
+        cursor: pointer;
+        display: inline-block;
+
+        &:hover {
+            background: darken($color-button, 10%);
+        }
+    }
+
+    .hamburgerButton {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 0;
+        background: transparent;
+        color: $color-text-tertiary;
+        cursor: pointer;
+    }
+}

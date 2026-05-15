@@ -1,0 +1,161 @@
+@use '@/styles/variables' as *;
+
+.certificationItem {
+    display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: stretch;
+
+    & + & {
+        margin-top: 1.5rem;
+    }
+}
+
+.certificationItemMarker {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 1rem;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: -1.5rem;
+        left: 50%;
+        width: 1px;
+        background: linear-gradient(
+            180deg,
+            rgba($color-button, 0.55) 0%,
+            rgba($color-button, 0.08) 100%
+        );
+        transform: translateX(-50%);
+    }
+
+    span {
+        position: relative;
+        z-index: 1;
+        width: 4rem;
+        height: 4rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: $radius-2xl;
+        border: 1px solid rgba($color-button, 0.35);
+        background: rgba($color-primary, 0.92);
+        box-shadow: 0 0 0 6px rgba($color-button, 0.03);
+        color: $color-button;
+    }
+}
+
+.certificationItemCard {
+    position: relative;
+    overflow: hidden;
+    padding: 1.5rem 2rem;
+    border-radius: $radius-xl;
+    border: 1px solid rgba($color-border, 0.18);
+    background: $color-primary;
+    box-shadow: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: -30% -10%;
+        background: radial-gradient(
+            65% 60% at 20% 18%,
+            rgba($color-hover-secondary, 0.18) 0%,
+            rgba($color-hover-secondary, 0.08) 36%,
+            rgba($color-hover-secondary, 0) 72%
+        );
+        filter: blur(28px);
+        opacity: 0;
+        transition: opacity 0.35s ease, transform 0.35s ease;
+        transform: scale(0.96);
+        pointer-events: none;
+    }
+
+    > * {
+        position: relative;
+        z-index: 1;
+    }
+
+    &:hover {
+        transform: translateY(-3px);
+        box-shadow: $shadow-card;
+        border-color: rgba($color-button, 0.28);
+
+        &::before {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+}
+
+.certificationItemMeta {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-bottom: 0.9rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+}
+
+.certificationItemYear {
+    color: $color-button;
+    font-weight: $font-weight-bold;
+}
+
+.certificationItemDivider {
+    width: 1.75rem;
+    height: 1px;
+    background: rgba($color-button, 0.45);
+}
+
+.certificationItemCategory {
+    color: $color-text-secondary;
+    font-weight: $font-weight-medium;
+}
+
+.certificationItemTitle {
+    margin: 0;
+    font-family: $font-family-secondary;
+    font-size: clamp(1.35rem, 1.1vw + 1rem, 1.85rem);
+    line-height: 1.15;
+    font-weight: $font-weight-medium;
+    color: $color-text-primary;
+}
+
+.certificationItemIssuer {
+    margin: 0.5rem 0 0;
+    font-family: $font-family-primary;
+    font-size: $font-size-small;
+    font-weight: $font-weight-medium;
+    color: $color-text-secondary;
+}
+
+.certificationItemDescription {
+    margin: 1rem 0 0;
+    font-family: $font-family-primary;
+    font-size: $font-size-small;
+    line-height: 1.7;
+    color: $color-text-secondary;
+}
+
+@media (max-width: 768px) {
+    .certificationItem {
+        grid-template-columns: 3.5rem minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .certificationItemMarker span {
+        width: 3.25rem;
+        height: 3.25rem;
+    }
+
+    .certificationItemCard {
+        padding: 1.25rem 1.25rem 1.35rem;
+    }
+}

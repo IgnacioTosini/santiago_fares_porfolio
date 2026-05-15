@@ -1,0 +1,64 @@
+@use '@/styles/variables' as *;
+
+.philosophyStep {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 100%;
+    min-width: 0;
+    z-index: 10;
+
+    .philosophyStepNumber {
+        font-family: $font-family-secondary;
+        margin-bottom: 1rem;
+        font-size: clamp(2.1rem, 2vw, 2.7rem);
+        font-weight: $font-weight-medium;
+        line-height: 1;
+        color: $color-text-tertiary;
+    }
+
+    .philosophyStepContent {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        .philosophyStepTitle {
+            margin: 0;
+            font-family: $font-family-primary;
+            font-size: $font-size-medium;
+            font-weight: $font-weight-medium;
+            line-height: 24px;
+            color: $color-text-primary;
+        }
+
+        .philosophyStepDescription {
+            margin: 0;
+            font-family: $font-family-primary;
+            font-size: $font-size-medium;
+            font-weight: $font-weight-regular;
+            line-height: 1.5;
+            color: $color-text-secondary;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .philosophyStep {
+        padding-bottom: 1rem;
+    }
+
+    .philosophyStep .philosophyStepNumber {
+        margin-bottom: 0.75rem;
+        font-size: 2rem;
+    }
+
+    .philosophyStep .philosophyStepContent .philosophyStepTitle {
+        font-size: $font-size-normal;
+        line-height: 1.35;
+    }
+
+    .philosophyStep .philosophyStepContent .philosophyStepDescription {
+        font-size: $font-size-small;
+    }
+}

@@ -1,0 +1,53 @@
+@use '@/styles/variables' as *;
+
+.aboutMeCertification {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    max-width: 280px;
+    gap: 1rem;
+    padding: 1.5rem 2rem;
+    background: $color-primary;
+    border-radius: $radius-xl;
+    border: 1px solid rgba($color-border, 0.2);
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+        box-shadow: $shadow-card;
+        transform: translateY(-2px);
+        transition: all 0.3s ease-in-out;
+    }
+
+    picture {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 45px;
+        border-radius: $radius-xl;
+        overflow: hidden;
+        flex-shrink: 0;
+        background-color: rgba($color-button, 0.1);
+
+        svg {
+            width: 40px;
+            height: 40px;
+            display: block;
+            color: $color-button;
+            padding: .5rem;
+            transition: transform 0.3s ease;
+
+            &:hover {
+                transform: scale(1.05);
+            }
+        }
+    }
+
+    span {
+        font-family: $font-family-primary;
+        font-size: $font-size-small;
+        font-weight: $font-weight-bold;
+        color: $color-text-secondary;
+    }
+}

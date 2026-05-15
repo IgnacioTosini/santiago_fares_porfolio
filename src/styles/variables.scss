@@ -1,0 +1,61 @@
+// 🎨 Colors
+$color-primary: #131614;
+$color-secondary: #F2F0EE;
+$color-accent: #221E1C;
+
+$color-background: linear-gradient(40deg, #0C110E 0%, #102015 90%, #1f3a25 100%); // fondo degradado general
+$color-text-gradient: linear-gradient(90deg, #f0f5e1 0%, #bfdc7d 62%, #87B73A 100%);
+
+$color-button: #87B73A;
+$color-button-secondary: #1F1F1F;
+
+$color-border: #7ba735;
+
+// 📝 Text colors
+$color-text-primary: #ffffff;
+$color-text-secondary: #a7a7a7;
+$color-text-tertiary: #7ba735;
+$color-text-quaternary: #141414;
+
+// 🎯 Hover
+$color-hover-primary: #ffffff;
+$color-hover-secondary: #7ba735;
+
+// ⚠️ States
+$color-error: #ff4d4f;
+$color-success: #87B73A;
+
+// 🌐 Social
+$color-instagram: #E1306C;
+$color-whatsapp: #7ba735;
+$color-tiktok: #3b3b3b;
+
+// 🔤 Fonts
+$font-family-primary: var(--font-inter), system-ui, sans-serif;
+$font-family-secondary: var(--font-space-grotesk), system-ui, serif;
+
+// 📏 Font sizes
+$font-size-xsmall: 12px;
+$font-size-small: 14px;
+$font-size-normal: 16px;
+$font-size-medium: 18px;
+$font-size-large: 24px;
+$font-size-xlarge: 32px;
+$font-size-xxlarge: 40px;
+$font-size-xxxlarge: 80px;
+
+// 🔠 Font weights
+$font-weight-thin: 300;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+
+// 📦 Border radius
+$radius-xl: 16px;
+$radius-2xl: 5rem;
+
+// 🌫 Shadows
+$shadow-soft: 0 10px 30px rgba(123, 167, 53, 0.08);
+$shadow-card: 0 5px 20px rgba(123, 167, 53, 0.28);
